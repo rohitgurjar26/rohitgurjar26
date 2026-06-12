@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there, I'm Rohit Kumar 👋
 
-<!--
-**rohitgurjar26/rohitgurjar26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an MCA graduate specializing in Linux Infrastructure Engineering, Cloud Technologies, and Automation using Ansible. I focus on converting manual system administration tasks into reliable, repeatable Infrastructure as Code (IaC).
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack & Skills
+- **Automation & IaC:** Ansible (Playbooks, Roles, Inventories)
+- **Operating Systems:** Red Hat Enterprise Linux (RHEL), Ubuntu Server, Rocky Linux
+- **Cloud Infrastructure:** Oracle Cloud Infrastructure (OCI)
+- **Core Services Administered:** Apache/Nginx, HAProxy Load Balancing, Firewalls (Iptables), DNS, Storage (RAID, NFS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📁 Key Automation Repositories
+* 🚀 **[ansible-linux-hardening](#)** - Automating OS security hardening, firewalls, and user access.
+* 🌐 **[ansible-web-infrastructure](#)** - Automated deployment of Nginx web servers and HAProxy load balancers.
+* 
